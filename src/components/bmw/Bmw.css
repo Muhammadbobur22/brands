@@ -1,0 +1,76 @@
+.bmw-container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 30px;
+    justify-content: center;
+    padding: 50px;
+}
+
+.bmw-card {
+    width: 320px;
+    border-radius: 20px;
+    color: #fff;
+    border: 1px solid black;
+}
+
+.bmw-image {
+    width: 100%;
+    height: 200px;
+}
+
+.bmw-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bmw-info {
+    padding: 25px;
+}
+
+.bmw-info h2 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: blue;
+}
+
+.bmw-info p {
+    color: white;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.bmw-tag {
+    background-color: blue;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.bmw-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.bmw-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: blue;
+}
+
+.bmw-btn {
+    background-color: blue;    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
